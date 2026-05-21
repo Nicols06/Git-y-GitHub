@@ -56,6 +56,10 @@ nav a:hover {
   color: #58a6ff;
 }
 
+#historia {
+  border-left: 4px solid #58a6ff;
+}
+
 footer {
   text-align: center;
   padding: 15px;
